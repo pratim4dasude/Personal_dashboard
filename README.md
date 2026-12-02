@@ -1,6 +1,7 @@
 # Personal Dashboard
 
 Portfolio site for Pratim Dasude, built with Next.js 16 (App Router), React 19 and Tailwind CSS 4.
+hosted : https://www.pratimdasude.com/
 
 ## Run
 
